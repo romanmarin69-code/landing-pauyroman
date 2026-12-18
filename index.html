@@ -412,7 +412,7 @@ const LOGOS = [
   ['flora','Flora','Monograma botánico'],
 ];
 const CASES = [
-  {k:'crearte',name:'crearte.',word:'CREARTE',tag:'Agencia de gestión de redes sociales y comunicación en Entre Ríos. Una cámara que entra al logo con el scroll.',url:'https://www.agenciacrearte.com/',c:'rgba(255,204,0,.5)',feat:['Animación con scroll','Packs con WhatsApp','Dominio propio']},
+  {k:'crearte',name:'crearte.',word:'CREARTE',tag:'Agencia de gestión de redes sociales y comunicación en Entre Ríos. Una cámara que entra al logo con el scroll.',url:'https://www.agenciacrearte.com/',c:'rgba(255,204,0,.5)',n:4,feat:['Animación con scroll','Packs con WhatsApp','Dominio propio']},
   {k:'manantial',name:'Manantial',word:'MANANTIAL',tag:'Papelería creativa. Personaje animado y galería de trabajos reales.',url:'https://romanmarin69-code.github.io/landing-manantial/',c:'rgba(250,96,17,.55)',feat:['Personaje animado','Galería de trabajos','Mobile first']},
   {k:'burguer',name:'Burguer Co.',word:'BURGUER',tag:'Smash burgers en San Nicolás. Hamburguesa que se arma capa por capa con el scroll.',url:'https://romanmarin69-code.github.io/landing-burguerco/',c:'rgba(255,110,20,.55)',feat:['Animación capa por capa','Menú con pedido','Mobile first']},
   {k:'dorear',name:'Dorear',word:'DOREAR',tag:'Café de especialidad en Puerto Madero. Render 3D y carta digital.',url:'https://romanmarin69-code.github.io/landing-dorear/',c:'rgba(214,170,100,.5)',feat:['Producto en 3D','Carta digital','Horarios en vivo']},
@@ -440,7 +440,7 @@ document.getElementById('cases').innerHTML = CASES.map((c,i) => `
         </div>
         <div class="phone">
           <div class="scr">
-            ${[0,1,2].map(j=>`<img src="img/sites/${c.k}-${j}.webp" alt="${j===0?'Landing de '+c.name:''}" loading="lazy" decoding="async">`).join('')}
+            ${[...Array(c.n||3).keys()].map(j=>`<img src="img/sites/${c.k}-${j}.webp" alt="${j===0?'Landing de '+c.name:''}" loading="lazy" decoding="async">`).join('')}
           </div>
           <div class="island"></div><div class="glare"></div>
         </div>
@@ -615,9 +615,9 @@ gsap.utils.toArray('.case').forEach(cs => {
   tl.fromTo(phone, { rotateY: -32, rotateX: 14, rotateZ: -4, scale: .78, y: 60 }, { rotateY: 0, rotateX: 0, rotateZ: 0, scale: 1, y: 0, ease: 'power2.out', duration: .3 }, 0)
     .fromTo(cs.querySelector('.glow'), { opacity: 0, scale: .6 }, { opacity: 1, scale: 1, duration: .3 }, 0)
     .fromTo(cs.querySelector('.word'), { xPercent: 0 }, { xPercent: -50, ease: 'none', duration: 1 }, 0)
-    .fromTo(cs.querySelectorAll('.info > *, .side > *'), { opacity: 0, y: 30 }, { opacity: 1, y: 0, stagger: .03, duration: .15 }, .08)
-    .to(imgs[1], { opacity: 1, duration: .08 }, .4)
-    .to(imgs[2], { opacity: 1, duration: .08 }, .66)
+    .fromTo(cs.querySelectorAll('.info > *, .side > *'), { opacity: 0, y: 30 }, { opacity: 1, y: 0, stagger: .03, duration: .15 }, .08);
+  imgs.forEach((im, j) => { if (j) tl.to(im, { opacity: 1, duration: .08 }, .4 + (j - 1) * .26 / Math.max(1, imgs.length - 2)); });
+  tl
     .to(phone, { rotateY: 22, rotateX: -6, scale: .9, y: -30, ease: 'power2.in', duration: .16 }, .84)
     .to(cs.querySelectorAll('.info, .side, .glow'), { opacity: 0, duration: .12 }, .88);
 });
