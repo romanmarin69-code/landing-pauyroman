@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pau y Roman — Logos y Landing Pages</title>
-<meta name="description" content="Logos y landing pages con nivel de cine. Plan Business $19.900 · Plan Star $39.800. Precio final, todo incluido.">
+<meta name="description" content="Logos y landing pages con nivel de cine. Plan Business $90.000 · Plan Star $190.000. Precio final, todo incluido.">
 <meta name="theme-color" content="#050505">
 <meta property="og:title" content="Pau y Roman — Tu marca, lista para el estreno">
-<meta property="og:description" content="Logos y landing pages con nivel de cine. Desde $19.900, precio final.">
+<meta property="og:description" content="Logos y landing pages con nivel de cine. Desde $90.000, precio final.">
 <meta property="og:image" content="https://romanmarin69-code.github.io/landing-pauyroman/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -192,6 +192,11 @@ header.top .pill{font-size:13px;font-weight:600;padding:9px 16px;border-radius:9
 .final-note{margin-top:14px;text-align:center}
 .cta-wrap{margin-top:28px}
 .cta-wrap .btn{width:100%;height:62px;font-size:17px}
+.star-note{list-style:none;margin:22px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;display:grid;gap:10px;font-size:14px;line-height:1.5;color:#c7c7cc}
+.star-note li{padding-left:18px;position:relative}
+.star-note li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.star-note b{color:var(--fg);font-weight:600}
+.star-note[hidden]{display:none}
 .cta-wrap small{display:block;text-align:center;margin-top:14px;color:var(--mute);font-size:13px}
 
 /* ---------- ending ---------- */
@@ -286,7 +291,7 @@ footer{padding:30px var(--gut) calc(90px + env(safe-area-inset-bottom));text-ali
     <div class="flare"></div>
     <div class="copy">
       <h1><span class="ln">Tu marca,</span><span class="ln thin">lista para</span><span class="ln">el estreno.</span></h1>
-      <p class="sub">Diseñamos logos y webs con nivel de cine. Desde <b>$19.900</b>, precio final.</p>
+      <p class="sub">Diseñamos logos y webs con nivel de cine. Desde <b>$90.000</b>, precio final.</p>
       <div class="ctas">
         <a class="btn btn-lime" href="#planes">Ver planes</a>
         <a class="btn btn-ghost" data-wa="Hola! 👋 Vengo de la web de @pauyroman.ok y quiero hacer una consulta." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
@@ -301,14 +306,14 @@ footer{padding:30px var(--gut) calc(90px + env(safe-area-inset-bottom));text-ali
   <div class="scene-head">
     <div class="slate mono"><span>Escena 01</span><span class="line"></span><span>Logos</span></div>
     <h2 class="reveal">Logos que se quedan <span class="thin">en la cabeza.</span></h2>
-    <p class="reveal">Diez estilos, una sola regla: que tu marca no se parezca a ninguna otra.</p>
+    <p class="reveal">Doce estilos, una sola regla: que tu marca no se parezca a ninguna otra.</p>
   </div>
   <div class="reel">
     <div class="beam"></div>
     <div class="strip">
       <div class="track" id="track"></div>
     </div>
-    <div class="reel-foot mono"><span id="reelN">01 / 10</span><span class="prog"><i id="reelP"></i></span><span>Deslizá ↓</span></div>
+    <div class="reel-foot mono"><span id="reelN">01 / 12</span><span class="prog"><i id="reelP"></i></span><span>Deslizá ↓</span></div>
   </div>
 </section>
 
@@ -317,7 +322,7 @@ footer{padding:30px var(--gut) calc(90px + env(safe-area-inset-bottom));text-ali
   <div class="scene-head">
     <div class="slate mono"><span>Escena 02</span><span class="line"></span><span>Landing pages</span></div>
     <h2 class="reveal">Webs que venden <span class="thin">mientras dormís.</span></h2>
-    <p class="reveal">Ya están en cartel. Entrá y probalas vos mismo.</p>
+    <p class="reveal">Una landing page es una <b>página web</b>: tu sitio propio, pensado para que te contacten. Ya están en cartel, entrá y probalas vos mismo.</p>
   </div>
   <div id="cases"></div>
 </section>
@@ -334,27 +339,32 @@ footer{padding:30px var(--gut) calc(90px + env(safe-area-inset-bottom));text-ali
       <button class="tile biz" data-plan="business" role="radio" aria-checked="false">
         <span class="chk"><svg><use href="#check"/></svg></span>
         <div><div class="pn">Business</div><div class="pd">Identidad de marca completa</div></div>
-        <div class="pp">$19.900</div>
+        <div class="pp">$90.000</div>
       </button>
       <button class="tile star sel" data-plan="star" role="radio" aria-checked="true">
         <span class="badge">MÁS ELEGIDO</span>
         <span class="chk"><svg><use href="#check"/></svg></span>
-        <div><div class="pn">Star</div><div class="pd">Identidad + landing page</div></div>
-        <div class="pp">$39.800</div>
+        <div><div class="pn">Star</div><div class="pd">Identidad + página web (landing page)</div></div>
+        <div class="pp">$190.000</div>
       </button>
     </div>
     <div class="rows" id="rows">
-      <div class="row big"><span class="k">Precio final</span><span class="v" id="vPrice">$39.800</span></div>
+      <div class="row big"><span class="k">Precio final</span><span class="v" id="vPrice">$190.000</span></div>
       <div class="row"><span class="k">Isologo profesional</span><span class="v"><svg><use href="#check"/></svg>Incluido</span></div>
       <div class="row"><span class="k">Manual de marca</span><span class="v"><svg><use href="#check"/></svg>Incluido</span></div>
       <div class="row"><span class="k">Paleta de colores</span><span class="v"><svg><use href="#check"/></svg>Incluida</span></div>
       <div class="row"><span class="k">Marca de agua</span><span class="v"><svg><use href="#check"/></svg>Incluida</span></div>
       <div class="row"><span class="k">PNG, JPG, PDF y más</span><span class="v"><svg><use href="#check"/></svg>Incluido</span></div>
       <div class="row"><span class="k">Archivos editables</span><span class="v"><svg><use href="#check"/></svg>Incluidos</span></div>
-      <div class="row landing"><span class="k">Landing page profesional</span><span class="v yes" id="vLanding"><svg><use href="#check"/></svg>Incluida</span></div>
+      <div class="row landing"><span class="k">Página web (landing page)</span><span class="v yes" id="vLanding"><svg><use href="#check"/></svg>Incluida</span></div>
     </div>
+    <ul class="star-note" id="starNote">
+      <li><b>Landing page = página web.</b> Tu sitio propio, listo para celular y compu.</li>
+      <li><b>El dominio lo compra el cliente</b> (por ejemplo, tumarca.com), a su nombre y a su cargo.</li>
+      <li><b>La web queda publicada en un repositorio libre de mantenimiento.</b></li>
+    </ul>
     <div class="cta-wrap">
-      <a class="btn btn-wa" id="planCta" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span id="planCtaTxt">Continuar con Star · $39.800</span></a>
+      <a class="btn btn-wa" id="planCta" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span id="planCtaTxt">Continuar con Star · $190.000</span></a>
       <small>Te llevamos a WhatsApp para coordinar el pago y arrancar.</small>
     </div>
   </div>
@@ -388,6 +398,8 @@ document.querySelectorAll('[data-wa]').forEach(a => a.href = wa(a.dataset.wa));
 
 /* ---------- data ---------- */
 const LOGOS = [
+  ['crearte','crearte.','Cliente real · Agencia'],
+  ['manantial','Manantial','Cliente real · Papelería'],
   ['rosa','Doña Rosa','Fileteado porteño'],
   ['porcion','La Porción','Mascota cartoon'],
   ['meridiano','Meridiano','Monograma de lujo'],
@@ -400,6 +412,8 @@ const LOGOS = [
   ['flora','Flora','Monograma botánico'],
 ];
 const CASES = [
+  {k:'crearte',name:'crearte.',word:'CREARTE',tag:'Agencia de gestión de redes sociales y comunicación en Entre Ríos. Una cámara que entra al logo con el scroll.',url:'https://www.agenciacrearte.com/',c:'rgba(255,204,0,.5)',feat:['Animación con scroll','Packs con WhatsApp','Dominio propio']},
+  {k:'manantial',name:'Manantial',word:'MANANTIAL',tag:'Papelería creativa. Personaje animado y galería de trabajos reales.',url:'https://romanmarin69-code.github.io/landing-manantial/',c:'rgba(250,96,17,.55)',feat:['Personaje animado','Galería de trabajos','Mobile first']},
   {k:'burguer',name:'Burguer Co.',word:'BURGUER',tag:'Smash burgers en San Nicolás. Hamburguesa que se arma capa por capa con el scroll.',url:'https://romanmarin69-code.github.io/landing-burguerco/',c:'rgba(255,110,20,.55)',feat:['Animación capa por capa','Menú con pedido','Mobile first']},
   {k:'dorear',name:'Dorear',word:'DOREAR',tag:'Café de especialidad en Puerto Madero. Render 3D y carta digital.',url:'https://romanmarin69-code.github.io/landing-dorear/',c:'rgba(214,170,100,.5)',feat:['Producto en 3D','Carta digital','Horarios en vivo']},
   {k:'vairon',name:'VAIRON',word:'VAIRON',tag:'Agencia de autos. Catálogo online con consulta directa por WhatsApp.',url:'https://romanmarin69-code.github.io/landing-vairon/',c:'rgba(40,90,220,.55)',feat:['Catálogo filtrable','Consulta por WhatsApp','Panel de gestión']},
@@ -440,8 +454,8 @@ document.getElementById('cases').innerHTML = CASES.map((c,i) => `
 
 /* ---------- plans (Netflix-style) ---------- */
 const PLANS = {
-  business:{name:'Business',price:'$19.900',landing:false},
-  star:{name:'Star',price:'$39.800',landing:true},
+  business:{name:'Business',price:'$90.000',landing:false},
+  star:{name:'Star',price:'$190.000',landing:true},
 };
 const tiles = document.querySelectorAll('.tile');
 const vPrice = document.getElementById('vPrice'), vLanding = document.getElementById('vLanding');
@@ -450,6 +464,7 @@ function selectPlan(id, animate){
   const p = PLANS[id];
   tiles.forEach(t => { const on = t.dataset.plan === id; t.classList.toggle('sel', on); t.setAttribute('aria-checked', on); });
   vPrice.textContent = p.price;
+  document.getElementById('starNote').hidden = !p.landing;
   vLanding.className = 'v ' + (p.landing ? 'yes' : 'no');
   vLanding.innerHTML = p.landing ? '<svg><use href="#check"/></svg>Incluida' : '<svg><use href="#dash"/></svg>No incluida';
   ctaTxt.textContent = `Continuar con ${p.name} · ${p.price}`;
